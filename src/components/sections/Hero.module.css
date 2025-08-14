@@ -1,0 +1,63 @@
+.heroSection {
+    align-items: flex-start;
+    justify-content: center;
+    padding-bottom: 5vw;
+    position: relative;
+}
+
+.content {
+    max-width: 1400px;
+    width: 100%;
+}
+
+.subtitle {
+    margin-top: 2rem;
+    max-width: 600px;
+    opacity: 0.8;
+}
+
+.scrollIndicator {
+    position: absolute;
+    bottom: 5vw;
+    right: 5vw;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.scrollText {
+    font-size: 0.875rem;
+    font-weight: 400;
+    opacity: 0.6;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+.scrollLine {
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(to bottom, var(--color-text), transparent);
+    opacity: 0.4;
+}
+
+@media (max-width: 768px) {
+    .heroSection {
+        padding-bottom: 10vw;
+    }
+    
+    .scrollIndicator {
+        bottom: 10vw;
+        right: 5vw;
+    }
+    
+    .scrollText {
+        writing-mode: horizontal-tb;
+        text-orientation: initial;
+    }
+    
+    .scrollLine {
+        width: 40px;
+        height: 1px;
+        background: linear-gradient(to right, var(--color-text), transparent);
+    }
+}

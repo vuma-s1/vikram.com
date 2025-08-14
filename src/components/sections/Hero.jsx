@@ -1,0 +1,24 @@
+import React from 'react';
+import TextReveal from '../shared/TextReveal';
+import styles from './Hero.module.css';
+
+const Hero = () => {
+    return (
+        <header id="hero" className={`section ${styles.heroSection}`}>
+            <div className={styles.content}>
+                <TextReveal as="h1" className="heading-display">
+                    Turning Good Businesses <br/>into Strong,<br/>Investor-Ready Organizations
+                </TextReveal>
+                <TextReveal as="p" className={`text-body ${styles.subtitle}`} delay={0.3}>
+                    Crafting digital experiences that blend creativity with functionality
+                </TextReveal>
+            </div>
+            <div className={styles.scrollIndicator}>
+                <span className={styles.scrollText}>Scroll to explore</span>
+                <div className={styles.scrollLine}></div>
+            </div>
+        </header>
+    );
+};
+
+export default Hero;
